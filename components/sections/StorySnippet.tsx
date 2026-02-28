@@ -18,24 +18,12 @@ export default function StorySnippet() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="relative aspect-[3/4] overflow-hidden"
         >
-          {/* Replace src with your actual photo */}
-          <div className="w-full h-full bg-bg-card flex items-center justify-center text-text-dim text-sm">
-            <div className="text-center">
-              <div className="w-16 h-16 border border-border rounded-full mx-auto mb-4 flex items-center justify-center text-2xl">
-                📸
-              </div>
-              <p>Replace with your photo</p>
-              <p className="text-xs mt-1">e.g. /images/cole-story.jpg</p>
-            </div>
-          </div>
-          {/* Uncomment when you have an image:
           <Image
             src="/images/cole-story.jpg"
             alt="Cole Besterfield — Calvary Coaching"
             fill
             className="object-cover"
           />
-          */}
 
           {/* Red accent corner */}
           <div className="absolute bottom-0 right-0 w-16 h-16 bg-accent" />
