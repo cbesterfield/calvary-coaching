@@ -2,29 +2,21 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowDown } from "lucide-react";
 
 export default function Hero() {
   return (
     <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
-      {/* Background Video / Image */}
+      {/* Background Image */}
       <div className="absolute inset-0 z-0">
-        {/* Placeholder gradient — replace with actual video/image from Instagram */}
-        <div className="w-full h-full bg-gradient-to-br from-neutral-900 via-neutral-950 to-black" />
-
-        {/* Uncomment below and replace src when you have a video file */}
-        {/*
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="w-full h-full object-cover"
-          poster="/images/hero-poster.jpg"
-        >
-          <source src="/videos/hero.mp4" type="video/mp4" />
-        </video>
-        */}
+        <Image
+          src="/images/hero-poster.jpg"
+          alt="Cole Besterfield — Calvary Coaching"
+          fill
+          className="object-cover object-top"
+          priority
+        />
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-bg-primary via-bg-primary/40 to-transparent" />

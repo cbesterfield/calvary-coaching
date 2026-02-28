@@ -2,17 +2,14 @@
 
 import { motion } from "framer-motion";
 import { Instagram } from "lucide-react";
+import Image from "next/image";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 
-// Placeholder grid — replace URLs with actual Instagram embed thumbnails
-// or integrate with Instagram Basic Display API
-const placeholderPosts = [
-  { id: 1, aspect: "square" },
-  { id: 2, aspect: "portrait" },
-  { id: 3, aspect: "square" },
-  { id: 4, aspect: "square" },
-  { id: 5, aspect: "portrait" },
-  { id: 6, aspect: "square" },
+const posts = [
+  { id: 1 },
+  { id: 2 },
+  { id: 3 },
+  { id: 4 },
 ];
 
 export default function InstagramFeed() {
@@ -58,8 +55,8 @@ export default function InstagramFeed() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-border">
-          {placeholderPosts.map((post, i) => (
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
+          {posts.map((post, i) => (
             <motion.a
               key={post.id}
               href="https://instagram.com/colebesterfield"
@@ -71,21 +68,12 @@ export default function InstagramFeed() {
               transition={{ duration: 0.5, delay: i * 0.07 }}
               className="group relative aspect-square bg-bg-card overflow-hidden block"
             >
-              {/* Placeholder content — replace with actual images */}
-              <div className="w-full h-full flex items-center justify-center text-text-dim">
-                <div className="text-center">
-                  <Instagram size={24} className="mx-auto mb-2 opacity-20" />
-                  <p className="text-xs opacity-30">Photo {post.id}</p>
-                </div>
-              </div>
-              {/*
               <Image
                 src={`/images/instagram-${post.id}.jpg`}
                 alt={`Cole Besterfield Instagram post ${post.id}`}
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-700"
               />
-              */}
 
               {/* Hover overlay */}
               <div className="absolute inset-0 bg-accent/0 group-hover:bg-accent/20 transition-colors duration-300 flex items-center justify-center">

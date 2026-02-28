@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
+import Image from "next/image";
 import AnimatedText from "@/components/ui/AnimatedText";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 
@@ -130,16 +131,9 @@ export default function AboutPage() {
             </p>
           </div>
 
-          {/* Photo placeholder */}
-          <div className="relative aspect-[3/4] bg-bg-card flex items-center justify-center text-text-dim overflow-hidden">
-            <div className="text-center">
-              <div className="text-4xl mb-3">📸</div>
-              <p className="text-sm">Replace with your photo</p>
-              <p className="text-xs mt-1 text-text-dim">/images/cole-about.jpg</p>
-            </div>
-            {/* Uncomment with real image:
+          {/* Photo */}
+          <div className="relative aspect-[3/4] overflow-hidden">
             <Image src="/images/cole-about.jpg" alt="Cole Besterfield" fill className="object-cover" />
-            */}
             <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-bg-secondary to-transparent" />
           </div>
         </div>
